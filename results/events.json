@@ -1,0 +1,104 @@
+{
+  "11": {
+    "log": 6068,
+    "log3": 6599,
+    "planks": 6607,
+    "stick": 6631,
+    "crafting_table": 6639,
+    "wooden_sword": 6671,
+    "wooden_pickaxe": 6687,
+    "meat": 9248,
+    "cobblestone": 10480,
+    "sealed": 10596
+  },
+  "23": {},
+  "47": {
+    "log": 535,
+    "log3": 538,
+    "planks": 546,
+    "stick": 570,
+    "crafting_table": 578,
+    "wooden_sword": 610,
+    "wooden_pickaxe": 626,
+    "cobblestone": 10609,
+    "sealed": 10641,
+    "coal": 10907,
+    "torch": 10915
+  },
+  "83": {
+    "log": 96,
+    "log3": 281,
+    "planks": 289,
+    "stick": 313,
+    "crafting_table": 321,
+    "wooden_sword": 353,
+    "wooden_pickaxe": 369,
+    "meat": 1223,
+    "sealed": 10583,
+    "cobblestone": 10757,
+    "coal": 11089,
+    "torch": 11097
+  },
+  "149": {
+    "log": 251,
+    "log3": 540,
+    "planks": 577,
+    "stick": 600,
+    "crafting_table": 609,
+    "wooden_sword": 641,
+    "wooden_pickaxe": 657,
+    "cobblestone": 10560,
+    "sealed": 10571
+  },
+  "211": {
+    "log": 73,
+    "log3": 250,
+    "planks": 258,
+    "stick": 282,
+    "crafting_table": 290,
+    "wooden_sword": 322,
+    "wooden_pickaxe": 338,
+    "meat": 4961,
+    "sealed": 10566,
+    "cobblestone": 10668
+  },
+  "307": {
+    "log": 256,
+    "log3": 1598,
+    "planks": 1606,
+    "stick": 1638,
+    "crafting_table": 1646,
+    "wooden_sword": 1678,
+    "wooden_pickaxe": 1694,
+    "sealed": 10630
+  },
+  "401": {
+    "log": 9584,
+    "planks": 9595,
+    "stick": 9600,
+    "crafting_table": 9878,
+    "wooden_sword": 9910,
+    "sealed": 10634
+  },
+  "503": {
+    "log": 659,
+    "log3": 850,
+    "planks": 858,
+    "stick": 882,
+    "crafting_table": 890,
+    "wooden_sword": 922,
+    "wooden_pickaxe": 938,
+    "sealed": 10571,
+    "cobblestone": 10616
+  },
+  "607": {
+    "log": 446,
+    "log3": 540,
+    "planks": 548,
+    "stick": 572,
+    "crafting_table": 580,
+    "wooden_sword": 612,
+    "wooden_pickaxe": 628,
+    "cobblestone": 12215
+  }
+}

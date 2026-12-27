@@ -1,0 +1,1 @@
+OPENING_SCALE = 0.0

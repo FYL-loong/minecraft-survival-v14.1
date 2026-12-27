@@ -1,0 +1,1 @@
+"""Standard-observation shaft controls."""

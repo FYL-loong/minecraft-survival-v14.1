@@ -1,0 +1,70 @@
+{
+  "teacher": {
+    "train": {
+      "worlds": 413,
+      "samples": 263869
+    },
+    "validation": {
+      "worlds": 40,
+      "samples": 24755
+    }
+  },
+  "new_teacher": {
+    "train": {
+      "worlds": 28,
+      "samples": 13886
+    },
+    "validation": {
+      "worlds": 4,
+      "samples": 1435
+    }
+  },
+  "field": {
+    "train": {
+      "worlds": 40,
+      "samples": 21891
+    },
+    "validation": {
+      "worlds": 8,
+      "samples": 4279
+    }
+  },
+  "field_ticks": 208963,
+  "field_injuries": 171,
+  "collection": {
+    "ticks": 262276,
+    "before_slice": 26784,
+    "after_slice": 26278,
+    "illegal": 10957,
+    "segments": 779
+  },
+  "batches": {
+    "bc": {
+      "epochs": 4,
+      "draws": 1249912,
+      "best": 4
+    },
+    "bc2": {
+      "epochs": 2,
+      "draws": 659672,
+      "best": 2
+    }
+  },
+  "rl": {
+    "update": 12,
+    "decisions": 2880,
+    "ticks": 32280,
+    "started": 4,
+    "episodes": 1
+  },
+  "rl2": {
+    "update": 10,
+    "decisions": 3200,
+    "ticks": 36262,
+    "started": 5,
+    "episodes": 1
+  },
+  "new_decisions": 6080,
+  "new_ticks": 68542,
+  "new_starts": 9
+}
